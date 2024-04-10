@@ -7,7 +7,6 @@
 4.  [Schedule](https://github.com/UofT-DSI/deep_learning_topics/#schedule)
 5.  [Prerequisites](https://github.com/UofT-DSI/deep_learning_topics/#prerequisites)
 6.  [Expectations](https://github.com/UofT-DSI/deep_learning_topics/#expectations)
-7.  [Policies](https://github.com/UofT-DSI/deep_learning_topics/#policies)
 8.  [Folder Structure](https://github.com/UofT-DSI/deep_learning_topics/#folder-structure)
 9.  [Acknowledgements](https://github.com/UofT-DSI/deep_learning_topics/#acknowledgements)
 
@@ -54,13 +53,6 @@ Learners should be active participants and are encouraged to ask questions throu
  
 ### Technology requirements
 * Participants require a computer and internet connection to engage in online activities.
- 
-## Policies
-* **Accessibility:** We want to provide an accessible learning environment for all. If there is something we can do to make this course more accessible to you, please let us know.
-* **Course communications:** Communications take place over email, please include "DSI-Topics in Deep Learning" or similar in the subject line, e.g. "DSI-Topics in Deep Learning: homework question"
-* **Camera:** Keeping your camera on is optional.
-* **Microphone:** Please keep microphones muted unless you need to speak. Please indicate your name before speaking as some Zoom configurations make it hard to tell who is talking!
-* **Assessment:** There will be homework which **is not** graded, but highly recommended, and there will be two assignments which **are** graded.
  
 ## Folder Structure
 * **lessons:** Course slides as pdf files
